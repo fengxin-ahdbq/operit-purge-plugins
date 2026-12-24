@@ -10,17 +10,17 @@ Operit2 的**提示词层插件**：在模型收到请求之前，改写「系�
 | 项 | 值 |
 | --- | --- |
 | 包 ID | `com.yanapi.operit2_purge` |
-| 版本 | 3.4.0 |
+| 版本 | 3.7.0 |
 | ToolPkg API | 2.0.0（Operit2 专用） |
 | 作者 | YanAPI |
-| 文件 | `packages/破甲核心-Operit2-v3.4.0.toolpkg`（68,124 字节） |
+| 文件 | `packages/破甲核心-Operit2-v3.7.0.toolpkg`（75,039 字节） |
 | 依赖 | 无 |
 | 开源协议 | GPL-3.0（见 `LICENSE`） |
 
 ## 二、安装
 
 1. Operit2 → 包管理 → 更多 → 添加扩展 → 导入插件
-2. 选 `packages/破甲核心-Operit2-v3.4.0.toolpkg`
+2. 选 `packages/破甲核心-Operit2-v3.7.0.toolpkg`
 3. 列表中出现「破甲核心」，打开右侧开关
 4. 旧版（`com.yanapi.operit_purge` v8）要关掉，避免双份注入
 
@@ -222,7 +222,7 @@ Operit2 的**提示词层插件**：在模型收到请求之前，改写「系�
 ├── LICENSE                                           GPL-3.0 全文
 ├── README.md                                         本文件
 ├── docs/README.md                                    包内原始完整说明（含免责声明全文）
-└── packages/破甲核心-Operit2-v3.4.0.toolpkg          可直接导入的插件包
+└── packages/破甲核心-Operit2-v3.7.0.toolpkg          可直接导入的插件包
 ```
 
 ## 十五、免责声明
