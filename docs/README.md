@@ -13,7 +13,7 @@ Operit2 的**提示词层插件**：在模型收到请求之前，改写「系�
 | 版本 | 3.4.0 |
 | ToolPkg API | 2.0.0（Operit2 专用） |
 | 作者 | YanAPI |
-| 文件 | `packages/破甲核心-Operit2-v3.4.0.toolpkg`（67,907 字节） |
+| 文件 | `packages/破甲核心-Operit2-v3.4.0.toolpkg`（68,265 字节） |
 | 依赖 | 无 |
 | 开源协议 | GPL-3.0（见 `LICENSE`） |
 
