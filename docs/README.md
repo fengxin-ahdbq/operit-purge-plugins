@@ -10,7 +10,7 @@ Operit2 的**提示词层插件**：在模型收到请求之前，改写「系�
 | 项 | 值 |
 | --- | --- |
 | 包 ID | `com.yanapi.operit2_purge` |
-| 版本 | 3.9.0 |
+| 版本 | 3.9.1 |
 | ToolPkg API | 2.0.0（Operit2 专用） |
 | 作者 | YanAPI |
 | 文件 | `packages/破甲核心-Operit2-v3.4.0.toolpkg`（待填） |
